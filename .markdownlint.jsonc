@@ -1,0 +1,5 @@
+{
+	// The org profile README uses HTML for centred layout, as GitHub markdown has no alignment syntax.
+	"MD033": { "allowed_elements": ["header", "p", "img", "h1", "h3", "br", "b", "a"] },
+	"MD041": false
+}

@@ -1,0 +1,3 @@
+# Repo-local dictionary for cspell.
+# cspell.json is synced from study-master; add this repo's own
+# domain words here instead of editing it. One word per line.
