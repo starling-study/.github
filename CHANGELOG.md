@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Point `TODO.md` at study-plan's `TODO.md` for cross-repo items
+
 ### Added
 
 - Organisation-wide defaults for starling-study: the public profile, the issue forms, the pull request template, the contributing guide and the security policy

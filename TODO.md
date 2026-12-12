@@ -1,7 +1,3 @@
 # .github TODO
 
-Cross-repo items are in `study-master/TODO.md`.
-
-## Open items
-
-None.
+Open items for every study repo are in [study-plan's TODO.md](https://github.com/starling-study/study-plan/blob/dev/TODO.md).
